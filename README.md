@@ -1,18 +1,26 @@
-# Available .NL One-Word Domains
+# 31,800 Available One-Word .nl Domains
 
-**Looking for a name, not a file?** [Find the strongest domain still available for your business](https://unique.domains/?utm_source=github&utm_medium=referral&utm_campaign=repo_nl_oneword_domains&utm_content=top_home).
+31,800 one-word .nl names are free to register today. Cheapest first year $6.98 at NameSilo, renewal $7.99 there. 62 .nl sales in the last 12 months, median $1,964.
 
-1,000 real .nl one-word domain names, refreshed every night, with their status and, when known, the price to register or buy them and what they renew at. One line of pandas, no scraping, no key.
+This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/nl?utm_source=github&utm_medium=referral&utm_campaign=repo_nl_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-Each word exists once on each ending. Unique.domains tracks [37,817 names on .nl](https://unique.domains/tld/nl); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
+**[See all 31,800 names at unique.domains/tld/nl](https://unique.domains/tld/nl?utm_source=github&utm_medium=referral&utm_campaign=repo_nl_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/nl-oneword-domains/raw/main/nl.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/nl-oneword-domains/raw/main/nl.json) • [.com list (4,549 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (42,615 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (19,453)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/nl-oneword-domains/stargazers)
 
-31,105 one-word .nl names are free to register today. Cheapest first year $6.98 at NameSilo, renewal $7.99 there. 62 .nl sales in the last 12 months, median $1,964.
+**How many one-word .nl domains are still available?**
 
-Live page: [unique.domains/tld/nl](https://unique.domains/tld/nl?utm_source=github&utm_medium=referral&utm_campaign=repo_nl_oneword_domains&utm_content=top_tld_page)
+31,800 of the 38,572 .nl names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
-<img alt="updated: daily" src="https://img.shields.io/badge/updated-daily-0969da"> <img alt="extract: 1,000 rows" src="https://img.shields.io/badge/extract-1%2C000%20rows-8250df"> <img alt="formats: CSV | JSON" src="https://img.shields.io/badge/formats-CSV%20%7C%20JSON-f59e0b"> <img alt="licence: CC BY 4.0" src="https://img.shields.io/badge/licence-CC%20BY%204.0-2ea44f">
+**How much does a .nl domain cost?**
+
+NameSilo is the cheapest first year today at $6.98, and renews at $7.99.
+
+**What do .nl domains sell for?**
+
+62 .nl sales in the last 12 months, median $1,964.
 
 ## Download
+
+<img alt="updated: daily" src="https://img.shields.io/badge/updated-daily-0969da"> <img alt="extract: 1,000 rows" src="https://img.shields.io/badge/extract-1%2C000%20rows-8250df"> <img alt="formats: CSV | JSON" src="https://img.shields.io/badge/formats-CSV%20%7C%20JSON-f59e0b"> <img alt="licence: CC BY 4.0" src="https://img.shields.io/badge/licence-CC%20BY%204.0-2ea44f">
 
 - [nl.csv](https://github.com/UniqueDomains/nl-oneword-domains/raw/main/nl.csv), 1,000 rows
 - [nl.json](https://github.com/UniqueDomains/nl-oneword-domains/raw/main/nl.json), 1,000 rows
@@ -24,34 +32,34 @@ df = pd.read_csv("https://raw.githubusercontent.com/UniqueDomains/nl-oneword-dom
 print(df.head())
 ```
 
-Also on Kaggle, with every ending: [One-Word Domains by Ending](https://www.kaggle.com/datasets/uniquedomains/one-word-domains-by-ending).
+Also on <a href="https://www.kaggle.com/datasets/uniquedomains/one-word-domains-by-ending"><img alt="Kaggle" src="https://img.shields.io/badge/Kaggle-20BEFF?logo=kaggle&logoColor=white"></a> <a href="https://huggingface.co/datasets/UniqueDomains/oneword-domains-by-ending"><img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-FFD21E?logo=huggingface&logoColor=black"></a>
 
 ## Sample rows
 
-The first 20 rows of the file, in the file's order.
+The first 20 names of the file in alphabetical order.
 
-| domain            | status    | purchase_price | renewal_price | attractiveness | demand | length |
-| ----------------- | --------- | -------------- | ------------- | -------------- | ------ | ------ |
-| undisciplined.nl  | available | $6.98          | $7.99         | medium         | low    | 13     |
-| snuck.nl          | available | $6.98          | $7.99         | medium         | low    | 5      |
-| obdurate.nl       | available | $6.98          | $7.99         | medium         | low    | 8      |
-| unlawful.nl       | available | $6.98          | $7.99         | high           | low    | 8      |
-| tumescent.nl      | available | $6.98          | $7.99         | medium         | low    | 9      |
-| coseismic.nl      | available | $7.48          | $8.98         | medium         | low    | 9      |
-| laic.nl           | available | $7.48          | $8.98         | high           | low    | 4      |
-| presenting.nl     | available | $6.98          | $7.99         | medium         | low    | 10     |
-| tamperproof.nl    | available | $6.98          | $7.99         | high           | low    | 11     |
-| empathetic.nl     | available | $6.98          | $7.99         | high           | low    | 10     |
-| unanimity.nl      | available | $6.98          | $7.99         | high           | low    | 9      |
-| outproduce.nl     | available | $6.98          | $7.99         | high           | low    | 10     |
-| consumerist.nl    | available | $7.48          | $8.98         | high           | low    | 11     |
-| selfregulating.nl | available | $6.98          | $7.99         | medium         | low    | 15     |
-| respectively.nl   | available | $7.70          | $7.70         | medium         | low    | 12     |
-| armies.nl         | available | $6.98          | $7.99         | medium         | low    | 6      |
-| diminishing.nl    | available | $6.98          | $7.99         | high           | low    | 11     |
-| debonnaire.nl     | available | $7.48          | $8.98         | medium         | low    | 10     |
-| arenga.nl         | available | $7.48          | $8.98         | medium         | low    | 6      |
-| folate.nl         | available | $7.48          | $8.98         | high           | low    | 6      |
+| domain         | status    | purchase_price | renewal_price | demand | length |
+| -------------- | --------- | -------------- | ------------- | ------ | ------ |
+| abatic.nl      | available | $6.98          | $7.99         | low    | 6      |
+| abiding.nl     | available | $6.98          | $7.99         | low    | 7      |
+| abolition.nl   | available | $7.48          | $8.98         | low    | 9      |
+| accented.nl    | available | $6.98          | $7.99         | low    | 8      |
+| accursed.nl    | available | $7.48          | $8.98         | low    | 8      |
+| aching.nl      | available | $6.98          | $7.99         | low    | 6      |
+| acidolysis.nl  | available | $6.98          | $7.99         | low    | 10     |
+| ackee.nl       | available | $7.48          | $8.98         | low    | 5      |
+| actinal.nl     | available | $6.98          | $7.99         | low    | 7      |
+| adelphia.nl    | available | $7.48          | $8.98         | low    | 8      |
+| adjunction.nl  | available | $6.98          | $7.99         | low    | 10     |
+| adjunctive.nl  | available | $6.98          | $7.99         | low    | 10     |
+| adjustor.nl    | available | $7.48          | $8.98         | low    | 8      |
+| adoptionist.nl | available | $6.98          | $7.99         | low    | 11     |
+| adventuress.nl | available | $6.98          | $7.99         | low    | 11     |
+| aetiologist.nl | available | $6.98          | $7.99         | low    | 11     |
+| afflatus.nl    | available | $6.98          | $7.99         | low    | 8      |
+| aftereffect.nl | available | $6.98          | $7.99         | low    | 11     |
+| agilely.nl     | available | $7.48          | $8.98         | low    | 7      |
+| agrestic.nl    | available | $6.98          | $7.99         | low    | 8      |
 
 ## What is in the data
 
@@ -70,7 +78,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 10,254 names in the live list today.
+- The files hold 1,000 rows of the 10,301 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
