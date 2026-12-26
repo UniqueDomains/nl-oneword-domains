@@ -1,14 +1,14 @@
-# 32,769 Available One-Word .nl Domains
+# 32,816 Available One-Word .nl Domains
 
-32,769 one-word .nl names are free to register today. Cheapest first year $6.98 at NameSilo, renewal $7.99 there. 70 .nl sales in the last 12 months, median $1,786.
+32,816 one-word .nl names are free to register today. Cheapest first year $6.98 at NameSilo, renewal $7.99 there. 70 .nl sales in the last 12 months, median $1,786.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/nl?utm_source=github&utm_medium=referral&utm_campaign=repo_nl_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 32,769 names at unique.domains/tld/nl](https://unique.domains/tld/nl?utm_source=github&utm_medium=referral&utm_campaign=repo_nl_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/nl-oneword-domains/raw/main/nl.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/nl-oneword-domains/raw/main/nl.json) • [.com list (21,114 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (95,680 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (30,155)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/nl-oneword-domains/stargazers)
+**[See all 32,816 names at unique.domains/tld/nl](https://unique.domains/tld/nl?utm_source=github&utm_medium=referral&utm_campaign=repo_nl_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/nl-oneword-domains/raw/main/nl.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/nl-oneword-domains/raw/main/nl.json) • [.com list (21,955 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (98,720 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (30,691)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/nl-oneword-domains/stargazers)
 
 **How many one-word .nl domains are still available?**
 
-32,769 of the 39,561 .nl names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+32,816 of the 39,610 .nl names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .nl domain cost?**
 
