@@ -4,7 +4,7 @@
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/nl?utm_source=github&utm_medium=referral&utm_campaign=repo_nl_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 33,012 names at unique.domains/tld/nl](https://unique.domains/tld/nl?utm_source=github&utm_medium=referral&utm_campaign=repo_nl_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/nl-oneword-domains/raw/main/nl.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/nl-oneword-domains/raw/main/nl.json) • [.com list (32,129 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (111,627 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (31,199)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/nl-oneword-domains/stargazers)
+**[See all 33,012 names at unique.domains/tld/nl](https://unique.domains/tld/nl?utm_source=github&utm_medium=referral&utm_campaign=repo_nl_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/nl-oneword-domains/raw/main/nl.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/nl-oneword-domains/raw/main/nl.json) • [.com list (32,630 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (112,837 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (31,199)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/nl-oneword-domains/stargazers)
 
 **How many one-word .nl domains are still available?**
 
@@ -40,26 +40,26 @@ The first 20 names of the file in alphabetical order.
 
 | domain         | status    | purchase_price | renewal_price | demand | length |
 | -------------- | --------- | -------------- | ------------- | ------ | ------ |
-| abatic.nl      | available | $6.98          | $7.99         | low    | 6      |
 | abiding.nl     | available | $6.98          | $7.99         | low    | 7      |
 | abolition.nl   | available | $7.48          | $8.98         | low    | 9      |
 | accented.nl    | available | $6.98          | $7.99         | low    | 8      |
 | accommode.nl   | available | —              | —             | low    | 9      |
 | accursed.nl    | available | $7.48          | $8.98         | low    | 8      |
+| aching.nl      | available | $6.98          | $7.99         | low    | 6      |
 | acidolysis.nl  | available | $6.98          | $7.99         | low    | 10     |
 | ackee.nl       | available | $7.48          | $8.98         | low    | 5      |
-| actinal.nl     | available | $6.98          | $7.99         | low    | 7      |
 | adelphia.nl    | available | $7.48          | $8.98         | low    | 8      |
 | adjunction.nl  | available | $6.98          | $7.99         | low    | 10     |
-| adjunctive.nl  | available | $6.98          | $7.99         | low    | 10     |
-| adjustor.nl    | available | $7.48          | $8.98         | low    | 8      |
 | adoptionist.nl | available | $6.98          | $7.99         | low    | 11     |
 | adventuress.nl | available | $6.98          | $7.99         | low    | 11     |
 | aetiologist.nl | available | $6.98          | $7.99         | low    | 11     |
-| afflatus.nl    | available | $6.98          | $7.99         | low    | 8      |
 | aftereffect.nl | available | $6.98          | $7.99         | low    | 11     |
 | agilely.nl     | available | $7.48          | $8.98         | low    | 7      |
 | agrestic.nl    | available | $6.98          | $7.99         | low    | 8      |
+| agrodolce.nl   | available | $6.98          | $7.99         | low    | 9      |
+| agrologic.nl   | available | $6.98          | $7.99         | low    | 9      |
+| aguish.nl      | available | $6.98          | $7.99         | low    | 6      |
+| alarming.nl    | available | $7.65          | $7.65         | low    | 8      |
 
 ## What is in the data
 
